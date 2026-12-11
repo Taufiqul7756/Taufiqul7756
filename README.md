@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Taufiqul Islam</h1>
+<h1 align="center">Taufiqul Islam · Full stack, from database to deploy</h1>
 
 <p align="center">Full Stack Software Engineer at CodeFusion AI · Dhaka, Bangladesh 🇧🇩</p>
 <p align="center">I build AI SaaS products with Next.js, Django and Node.js, and ship them to production on Azure 🚀</p>
@@ -12,7 +12,8 @@
 
 <hr>
 
-- 🔭 Building **Creative Genie Suite**, a multi-tenant AI SaaS platform with nine apps
+- <img src="https://flagcdn.com/20x15/gb.png" width="20" height="15" alt="UK" /> **UK client:** building [Creative Genie Suite](https://my.creativegenie.ai), a multi-tenant SaaS platform with nine apps, and [Creative Experience](https://www.creativexperience.ai). I lead a team of 4 engineers.
+- <img src="https://flagcdn.com/20x15/de.png" width="20" height="15" alt="Germany" /> **German client:** working inside the client's in-house team. I built [Comvado](https://comvado.de) single-handedly, end to end, and developed the frontend of [Savify](https://savify.io).
 - 🤖 Working with LLMs: tool calling, RAG, LangChain, LangGraph
 - 🧪 Test-first (TDD) with Jest and Playwright
 - ✍️ I write at [taufiqulislam.com/blog](https://www.taufiqulislam.com/blog/)
